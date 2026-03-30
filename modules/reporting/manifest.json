@@ -1,0 +1,8 @@
+﻿{
+  "name": "reporting",
+  "display_name": "REPORTING",
+  "version": "0.1.0",
+  "depends": ["core"],
+  "installable": true,
+  "auto_install": false
+}

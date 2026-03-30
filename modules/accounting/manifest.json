@@ -1,0 +1,8 @@
+﻿{
+  "name": "accounting",
+  "display_name": "ACCOUNTING",
+  "version": "0.1.0",
+  "depends": ["core"],
+  "installable": true,
+  "auto_install": false
+}

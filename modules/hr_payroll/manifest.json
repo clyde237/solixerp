@@ -1,0 +1,8 @@
+﻿{
+  "name": "hr_payroll",
+  "display_name": "HR_PAYROLL",
+  "version": "0.1.0",
+  "depends": ["core"],
+  "installable": true,
+  "auto_install": false
+}

@@ -1,0 +1,8 @@
+﻿{
+  "name": "new_module",
+  "display_name": "New Module",
+  "version": "0.1.0",
+  "depends": ["core"],
+  "installable": true,
+  "auto_install": false
+}
